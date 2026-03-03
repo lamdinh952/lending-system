@@ -25,7 +25,6 @@ public class User {
     @Column(nullable = false)
     private String role;
 
-    @Enumerated(EnumType.STRING)
     @Column(nullable = false)
-    private UserStatus status;
+    private String status;
 }

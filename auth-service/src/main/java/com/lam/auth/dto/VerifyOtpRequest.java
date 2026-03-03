@@ -1,7 +1,12 @@
 package com.lam.auth.dto;
 
-@Getter
-@Setter
+import jakarta.validation.constraints.NotBlank;
+import lombok.*;
+
+@Data
+@Builder
+@AllArgsConstructor
+@NoArgsConstructor
 public class VerifyOtpRequest {
 
     @NotBlank
